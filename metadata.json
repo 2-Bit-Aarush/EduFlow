@@ -1,0 +1,7 @@
+{
+  "name": "EduFlow - College Companion",
+  "description": "A student-centric mobile-first app for viewing official timetables, managing personal notes, and sharing study resources.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
