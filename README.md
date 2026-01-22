@@ -1,20 +1,81 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# EduFlow – College Companion App
 
-# Run and deploy your AI Studio app
+EduFlow is a full-stack college companion application designed to help students manage their **daily timetable**, **personal notes**, and **shared academic resources** in one place.
 
-This contains everything you need to run your app locally.
+This project was built as a hands-on learning exercise to understand how a real-world full-stack application works beyond tutorials.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1CnUzWdg4NIP1zn8QHRD_681uqFXqozQi
+---
 
-## Run Locally
+## 🚀 Features (Current State)
 
-**Prerequisites:**  Node.js
+### ✅ Implemented
+- **User Authentication**
+  - Email & password based login/register
+  - JWT-based authentication
+- **Branch-based Timetable System**
+  - Backend supports branch-wise (ECE / CSE) timetables
+  - Data stored in SQLite
+  - API endpoint to fetch timetable by day
+- **Backend Architecture**
+  - Node.js + Express
+  - SQLite database
+  - JWT auth middleware
+  - Modular routes & controllers
+- **Frontend (React + Vite)**
+  - Onboarding flow (branch & semester selection)
+  - Timetable UI structure
+  - Notes & Library UI scaffolding
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## ⚠️ Current Status / Known Issues
+
+- The **backend APIs are functional** and correctly return timetable data when queried directly.
+- The **frontend UI is partially wired** and currently does not consistently render timetable data.
+- The project is in an **integration/debugging phase**, where frontend–backend communication issues are being resolved.
+- Notes upload and shared library are present at UI level but not fully production-ready.
+
+This repository reflects a **real development snapshot**, not a polished demo.
+
+---
+
+## 🧠 What I Learned From This Project
+
+This project taught me far more than a “finished clone” ever could:
+
+- How JWT authentication actually works in practice
+- How frontend–backend integration can fail even when both sides “work”
+- Debugging network, environment variables, ports, and routing
+- Understanding Express middleware vs controllers
+- Managing SQLite in a backend project
+- Why real-world debugging is harder than writing code
+
+I intentionally chose to push through these issues instead of restarting the project, to experience how real software problems are solved.
+
+---
+
+## 🛠 Tech Stack
+
+- **Frontend:** React, TypeScript, Vite
+- **Backend:** Node.js, Express
+- **Database:** SQLite
+- **Auth:** JWT
+- **Tools:** VS Code, Thunder Client, Git
+
+---
+
+## 🔮 Planned Improvements
+
+- Complete frontend ↔ backend data binding
+- Improve timetable UI rendering
+- Finalize notes upload & shared library
+- Add error handling and loading states
+- Convert into a PWA / mobile-first experience
+
+---
+
+## 📌 Note
+
+This project is intentionally published in its current state to reflect the **real development journey**, including challenges faced during integration.
+
+Progress > perfection.
